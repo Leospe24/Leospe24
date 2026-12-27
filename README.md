@@ -2,6 +2,8 @@
 
 ### Software Engineer · DevOps & Cloud Infrastructure
 
+☁️ **AWS Certified:** [Cloud Practitioner](https://www.credly.com/badges/8b37a591-1960-401f-a09b-8baf0dd230bd/public_url) · [AI Practitioner](https://www.credly.com/badges/eaddc840-dd70-4977-b31f-52da6b923c29/public_url)
+
 I build and ship real things — from full-stack web apps to cloud infrastructure provisioned with Terraform and deployed to AWS. My recent work has been focused on DevOps: containerization, CI/CD pipelines, IaC, and serverless architectures.
 
 Based in Accra, Ghana.
@@ -19,6 +21,10 @@ Based in Accra, Ghana.
 | **Systems** | Linux (Ubuntu), SSH orchestration, multi-node administration |
 | **Databases** | PostgreSQL, MongoDB, MSSQL, MySQL |
 | **Previously** | MERN/PERN full-stack, C/C++, .NET, React, PHP |
+
+---
+
+**Certifications:** [AWS Certified Cloud Practitioner](https://www.credly.com/badges/8b37a591-1960-401f-a09b-8baf0dd230bd/public_url) · [AWS Certified AI Practitioner](https://www.credly.com/badges/eaddc840-dd70-4977-b31f-52da6b923c29/public_url)
 
 ---
 
